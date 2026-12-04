@@ -21,7 +21,7 @@
     "react-dom": "^19.2.0",
     "react-markdown": "^9.0.1",
     "react-modal": "^3.16.3",
-    "react-router-dom": "^6.28.0",
+    "react-router-dom": "^7.18.7",
     "reactflow": "^11.11.3",
     "remark-gfm": "^4.0.0",
     "zustand": "^5.0.8"
